@@ -1,0 +1,9 @@
+# for python ignore files
+*.pyc
+__pycache__/   
+# for sympy plots
+*.png
+
+# environment files
+.env
+.venv
